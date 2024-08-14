@@ -2,25 +2,25 @@
 Welcome to the official Wiki for "The Ultimate Node.js Tutorial for Beginners (2024)." This course is designed to take you from a complete novice to a competent Node.js developer. The course consists of 12 parts, each building on the last to help you develop a full-featured Node.js application.
 
 ## Table of Contents
-[Introduction](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#introduction)
-[Course Overview](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#course-overview)
-[Video Series](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#video-series)
-[Part 1: Introduction to Node.js and Environment Setup](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-1-introduction-to-nodejs-and-environment-setup)
-[Part 2: Building a Simple Web Server with Express](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-2-building-a-simple-web-server-with-express)
-[Part 3: Understanding RESTful APIs](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-3-understanding-restful-apis)
-[Part 4: Working with MongoDB](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-4-working-with-mongodb)
-[Part 5: Implementing CRUD Operations](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-5-implementing-crud-operations)
-[Part 6: Middleware and Error Handling](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-6-middleware-and-error-handling)
-[Part 7: Data Validation and Testing](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-7-data-validation-and-testing)
-[Part 8: Adding Authentication and Authorization](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-8-adding-authentication-and-authorization)
-[Part 9: Deploying Your Node.js Application](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-9-deploying-your-nodejs-application)
-[Part 10: Monitoring and Scaling Your Node.js Application](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-10-monitoring-and-scaling-your-nodejs-application)
-[Part 11: Working with WebSockets for Real-Time Communication](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-11-working-with-websockets-for-real-time-communication)
-[Part 12: Introduction to Microservices with Node.js](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-12-introduction-to-microservices-with-nodejs)
-[Resources](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#resources)
-[FAQ](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#faq)
-[Contributing](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#contributing)
-[License](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#license)
+- [Introduction](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#introduction)
+- [Course Overview](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#course-overview)
+- [Video Series](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#video-series)
+- [Part 1: Introduction to Node.js and Environment Setup](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-1-introduction-to-nodejs-and-environment-setup)
+- [Part 2: Building a Simple Web Server with Express](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-2-building-a-simple-web-server-with-express)
+- [Part 3: Understanding RESTful APIs](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-3-understanding-restful-apis)
+- [Part 4: Working with MongoDB](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-4-working-with-mongodb)
+- [Part 5: Implementing CRUD Operations](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-5-implementing-crud-operations)
+- [Part 6: Middleware and Error Handling](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-6-middleware-and-error-handling)
+- [Part 7: Data Validation and Testing](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-7-data-validation-and-testing)
+- [Part 8: Adding Authentication and Authorization](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-8-adding-authentication-and-authorization)
+- [Part 9: Deploying Your Node.js Application](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-9-deploying-your-nodejs-application)
+- [Part 10: Monitoring and Scaling Your Node.js Application](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-10-monitoring-and-scaling-your-nodejs-application)
+- [Part 11: Working with WebSockets for Real-Time Communication](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-11-working-with-websockets-for-real-time-communication)
+- [Part 12: Introduction to Microservices with Node.js](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#part-12-introduction-to-microservices-with-nodejs)
+- [Resources](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#resources)
+- [FAQ](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#faq)
+- [Contributing](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#contributing)
+- [License](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#license)
 
 ## Introduction
 Node.js is a powerful JavaScript runtime that allows you to build server-side applications with ease. This course is tailored for beginners who want to learn Node.js from scratch. By the end of this series, you’ll have a solid foundation in Node.js and will be able to build, deploy, and manage your own applications.
@@ -125,7 +125,7 @@ Node.js Documentation
 ### Heroku Documentation
 [GitHub Repository](https://github.com/josephakaro/The-Ultimate-Node.js-Tutorial-for-Beginners-2024/wiki/_new#)
 
-FAQ
+## FAQ
 ### Q: Do I need to have prior knowledge of JavaScript to follow this course?
 A: Yes, a basic understanding of JavaScript is recommended.
 
